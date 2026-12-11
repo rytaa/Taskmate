@@ -1,17 +1,12 @@
-import path from "node:path";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-import tailwindcss from "@tailwindcss/vite";
+import path from "path";
 
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  plugins: [react()],
   resolve: {
-    alias: { "@": path.resolve(__dirname, "./src") },
-  },
-  server: {
-    port: 3000,
-    proxy: {
-      "/api": { target: "http://localhost:8001", changeOrigin: true },
+    alias: {
+      "@": path.resolve(__dirname, "./src"),
     },
   },
 });
