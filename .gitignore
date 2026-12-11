@@ -1,5 +1,4 @@
-# Object file
-*.o
-
-# Ada Library Information
-*.ali
+git status
+git add .
+git commit -m "Fix frontend folder structure and path aliases for Vercel build"
+git push origin rytaa-studentplanner-1
